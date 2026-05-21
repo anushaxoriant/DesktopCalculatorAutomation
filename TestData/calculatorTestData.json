@@ -1,0 +1,37 @@
+{
+  "AdditionScenarios": [
+    {
+      "FirstNumber": "5",
+      "SecondNumber": "7",
+      "ExpectedResult": "12"
+    },
+    {
+      "FirstNumber": "123",
+      "SecondNumber": "456",
+      "ExpectedResult": "579"
+    },
+    {
+      "FirstNumber": "10.5",
+      "SecondNumber": "20.3",
+      "ExpectedResult": "30.8"
+    }
+  ],
+
+  "MultiplicationScenarios": [
+    {
+      "FirstNumber": "5",
+      "SecondNumber": "5",
+      "ExpectedResult": "25"
+    },
+    {
+      "FirstNumber": "12",
+      "SecondNumber": "10",
+      "ExpectedResult": "120"
+    },
+    {
+      "FirstNumber": "12.5",
+      "SecondNumber": "2",
+      "ExpectedResult": "25"
+    }
+  ]
+}
